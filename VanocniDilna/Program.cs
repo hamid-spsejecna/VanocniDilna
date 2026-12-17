@@ -4,7 +4,34 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.OutputEncoding = System.Text.Encoding.UTF8;
-        Console.WriteLine("Veselé Vánoce!");
-    }
+        List<string> darky = new List<string>();
+        
+        bool stop =  false;
+
+        while (stop != true )
+        {
+            Console.WriteLine($"Co jezisek nadeli?");
+            string odpoved = Console.ReadLine();
+            if (odpoved == " ")
+            {
+                stop = true;
+            }
+            darky.Add(odpoved);
+        }
+            
+            
+            
+    
+        
+
+
+
+
+
+
+
+
+
+    } 
+
 }
