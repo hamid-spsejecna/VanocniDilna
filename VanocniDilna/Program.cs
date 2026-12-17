@@ -17,6 +17,7 @@ class Program
                 stop = true;
             }
             darky.Add(odpoved);
+            
         }
             
             
